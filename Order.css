@@ -1,0 +1,142 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8FAFC;
+    min-height:100vh;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar{
+    background:#0F172A;
+    padding:20px 8%;
+    color:#FFFFFF;
+    font-size:20px;
+    font-weight:600;
+    letter-spacing:0.5px;
+}
+
+/* ===== MAIN WRAPPER ===== */
+.wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+/* ===== ORDER CONTAINER ===== */
+.order-container{
+    width:800px;
+    background:#FFFFFF;
+    padding:70px;
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(15,23,42,0.18);
+    border-top:6px solid #2563EB;
+}
+
+.order-container h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+    color:#0F172A;
+    position:relative;
+}
+
+.order-container h1::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:#F97316;
+    display:block;
+    margin:15px auto 0;
+    border-radius:5px;
+}
+
+/* ===== FORM ===== */
+.form-group{
+    margin-bottom:28px;
+}
+
+label{
+    display:block;
+    font-size:17px;
+    font-weight:600;
+    margin-bottom:8px;
+    color:#0F172A;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:16px 18px;
+    font-size:16px;
+    border-radius:14px;
+    border:1px solid #CBD5E1;
+    outline:none;
+    background:#F1F5F9;
+    transition:0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#2563EB;
+    background:#FFFFFF;
+    box-shadow:0 0 0 4px rgba(37,99,235,0.15);
+}
+
+textarea{
+    resize:none;
+}
+
+input[type="file"]{
+    padding:12px;
+}
+
+/* ===== BUTTON ===== */
+.submit-btn{
+    width:100%;
+    padding:18px;
+    font-size:18px;
+    font-weight:600;
+    border:none;
+    border-radius:30px;
+    background:#2563EB;
+    color:#FFFFFF;
+    cursor:pointer;
+    transition:0.3s ease;
+    margin-top:10px;
+}
+
+.submit-btn:hover{
+    background:#1E40AF;
+    transform:translateY(-3px);
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#020617;
+    color:#CBD5E1;
+    text-align:center;
+    padding:30px;
+    font-size:14px;
+    letter-spacing:0.5px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .order-container{
+        width:95%;
+        padding:40px;
+    }
+
+    .order-container h1{
+        font-size:32px;
+    }
+}
